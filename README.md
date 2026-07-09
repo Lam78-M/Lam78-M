@@ -97,14 +97,9 @@
 
 ## 📊 GitHub Analytics
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Lam78-M&show_icons=true&theme=tokyonight&hide_border=true"/>
 
 <br>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lam78-M&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br>
-
+ 
 <img src="https://streak-stats.demolab.com?user=Lam78-M&theme=tokyonight&hide_border=true"/>
 
 <br>
