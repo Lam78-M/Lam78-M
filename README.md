@@ -14,6 +14,7 @@
 </p>
 
 ---
+<br>
 
 ## 🚀 Current Activities
 
@@ -24,6 +25,9 @@
 * 📚 Learning clean architecture, scalable application design, and industry best practices.
 
 ---
+
+<br>
+<br>
 
 ## 💻 Tech Stack
 
