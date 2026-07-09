@@ -27,37 +27,56 @@ My goal is to grow into a professional Full Stack Developer by building impactfu
 
 ## 💻 Skills
 
-### 🎨 Frontend
+<div align="center">
 
+<table>
+<tr>
+<td align="center">
 
-<p>
+<h3>🎨 Frontend</h3>
+
 <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,react,nextjs" />
-</p>
 
+</td>
+</tr>
+</table>
 
-### ⚙️ Backend
+<table>
+<tr>
+<td align="center">
 
-<p>
+<h3>⚙️ Backend</h3>
+
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-</p>
 
-### 🛠 Tools & Technologies
+</td>
+</tr>
+</table>
 
-<p>
+<table>
+<tr>
+<td align="center">
+
+<h3>🛠 Tools & Technologies</h3>
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,firebase,vercel" />
-</p>
 
+</td>
+</tr>
+</table>
+
+</div>
 ---
 
 ## 🌐 Connect With Me
 
 <p align="left">
 <a href="YOUR_PORTFOLIO_LINK" target="_blank">
-<img src="https://skillicons.dev/icons?i=vercel" height="45"/>
+<img src="https://ayat-alabi-portfolio.vercel.app" height="45"/>
 </a>
 
 <a href="YOUR_LINKEDIN_LINK" target="_blank">
-<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
+<img src="https://www.linkedin.com/in/ayat-alabi-lam" height="45"/>
 </a>
 
 <a href="YOUR_GITHUB_LINK" target="_blank">
@@ -70,6 +89,9 @@ My goal is to grow into a professional Full Stack Developer by building impactfu
 
 <a href="YOUR_TWITTER_LINK" target="_blank">
 <img src="https://skillicons.dev/icons?i=twitter" height="45"/>
+</a>
+<a href="YOUR_FACEBOOK_LINK" target="_blank">
+<img src="https://www.facebook.com/ayat.alabilam" height="45"/>
 </a>
 </p>
 
