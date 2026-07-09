@@ -25,48 +25,36 @@ My goal is to grow into a professional Full Stack Developer by building impactfu
 
 ---
 
-## 💻 Skills
+## 💻 Tech Stack
 
-<div align="center">
+### 🌐 Frontend
 
-<table>
-<tr>
-<td align="center">
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" />
+</p>
 
-<h3>🎨 Frontend</h3>
+### ⚙️ Backend
 
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,js,react,nextjs" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+</p>
 
-</td>
-</tr>
-</table>
+### 🛠 Tools
 
-<table>
-<tr>
-<td align="center">
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm,vercel,postman" />
+</p>
 
-<h3>⚙️ Backend</h3>
+### 🤖 AI & Productivity
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+<p align="left">
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-8E75FF?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Motion_AI-7C3AED?style=for-the-badge&logo=motion&logoColor=white" />
+</p>
 
-</td>
-</tr>
-</table>
 
-<table>
-<tr>
-<td align="center">
-
-<h3>🛠 Tools & Technologies</h3>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm,firebase,vercel" />
-
-</td>
-</tr>
-</table>
-
-</div>
----
 
 ## 🌐 Connect With Me
 
