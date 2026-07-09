@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="YOUR_BANNER_IMAGE_LINK" alt="GitHub Banner" width="100%" />
+  <img src="https://github.com/Lam78-M/Lam78-M/blob/main/Gemini_Generated_Image_1dinqc1dinqc1din.png" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Ayat Alabi Lam</h1>
