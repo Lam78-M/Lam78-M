@@ -7,10 +7,10 @@
 <h3 align="center">Junior MERN Stack Developer</h3>
 
 <p align="center">
-Passionate about building modern, responsive, and scalable web applications with the MERN Stack.
-I enjoy transforming ideas into real-world solutions through clean code and intuitive user experiences.
-Currently expanding my expertise in Next.js, backend development, and software architecture while continuously improving my problem-solving skills.
-My goal is to grow into a professional Full Stack Developer by building impactful and production-ready applications.
+- 👋 Passionate about building modern, responsive, and scalable web applications with the MERN Stack.
+- 💻 I enjoy transforming ideas into real-world solutions through clean code and intuitive user experiences.
+- 🚀 Currently expanding my expertise in Next.js, backend development, and software architecture while continuously improving my problem-solving skills.
+- 🌱 My goal is to grow into a professional Full Stack Developer by building impactful and production-ready applications.
 </p>
 
 ---
