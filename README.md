@@ -58,29 +58,27 @@ My goal is to grow into a professional Full Stack Developer by building impactfu
 
 ## 🌐 Connect With Me
 
-<p align="left">
-<a href="YOUR_PORTFOLIO_LINK" target="_blank">
-<img src="https://ayat-alabi-portfolio.vercel.app" height="45"/>
-</a>
+<h2 align="center">🌐 Connect With Me</h2>
 
-<a href="YOUR_LINKEDIN_LINK" target="_blank">
-<img src="https://www.linkedin.com/in/ayat-alabi-lam" height="45"/>
-</a>
-
-<a href="YOUR_GITHUB_LINK" target="_blank">
-<img src="https://skillicons.dev/icons?i=github" height="45"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
-</a>
-
-<a href="YOUR_TWITTER_LINK" target="_blank">
-<img src="https://skillicons.dev/icons?i=twitter" height="45"/>
-</a>
-<a href="YOUR_FACEBOOK_LINK" target="_blank">
-<img src="https://www.facebook.com/ayat.alabilam" height="45"/>
-</a>
+<p align="center">
+  <a href="https://ayat-alabi-portfolio.vercel.app" target="_blank">
+    <img src="https://skillicons.dev/icons?i=vercel" />
+  </a>
+  <a href="https://www.linkedin.com/in/ayat-alabi-lam" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  <a href="https://github.com/Lam78-M" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a>
+  <a href="mailto:ayatlam63@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+  <a href="https://x.com/YOUR_USERNAME" target="_blank">
+    <img src="https://skillicons.dev/icons?i=twitter" />
+  </a>
+  <a href="https://www.facebook.com/ayat.alabilam" target="_blank">
+    <img src="https://img.icons8.com/color/48/facebook-new.png"/>
+  </a>
 </p>
 
 ---
