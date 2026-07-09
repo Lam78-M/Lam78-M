@@ -4,7 +4,7 @@
 
 # Hi 👋, I'm AYAT ALABI LAM
 
-### Frontend Developer
+Junior MERN Stack Developer
 
 Here are some ideas to get you started:
 
