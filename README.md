@@ -82,13 +82,9 @@
     <img src="https://skillicons.dev/icons?i=github" />
   </a>
 
-  <a href="mailto:ayatlam63@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
 
-  <a href="https://www.facebook.com/ayat.alabilam">
-    <img src="https://img.icons8.com/color/48/facebook-new.png" height="48"/>
-  </a>
+
+
 </p>
 
 <br>
