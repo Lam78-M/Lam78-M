@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/Lam78-M/Lam78-M/blob/main/Gemini_Generated_Image_1dinqc1dinqc1din.png" />
+</p>
+
 # Hi 👋, I'm AYAT ALABI LAM
 
 ### Frontend Developer
